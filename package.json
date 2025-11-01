@@ -1,0 +1,19 @@
+{
+  "name": "nodejs-addon",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "node-gyp clean && node-gyp clean && node-gyp configure && node-gyp build",
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "ylcnfrht",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "node-addon-api": "^8.5.0"
+  },
+  "devDependencies": {
+    "node-gyp": "^11.5.0"
+  }
+}
